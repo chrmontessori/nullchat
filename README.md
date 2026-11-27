@@ -3,7 +3,7 @@
 Anonymous, end-to-end encrypted, ephemeral chat rooms. No accounts. No logs. No stored metadata about who you are.
 
 **Clearnet:** [nullchat.org](https://www.nullchat.org)
-**Tor:** `http://5ril7wg5rvrpc25l2vjkwufmum26gwzrk5hf2mvfjkdrsyj3p54a52yd.onion`
+**Tor:** `http://562eq4tjnhvjvvyhhe2fd2wsj6hbxedgwcorej2nqbxbo6kj7im4vmqd.onion`
 
 ## How it works
 

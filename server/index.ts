@@ -36,7 +36,7 @@ const MIME: Record<string, string> = {
 };
 
 const ONION_HOST =
-  "5ril7wg5rvrpc25l2vjkwufmum26gwzrk5hf2mvfjkdrsyj3p54a52yd.onion";
+  "562eq4tjnhvjvvyhhe2fd2wsj6hbxedgwcorej2nqbxbo6kj7im4vmqd.onion";
 
 const STATIC_HEADERS: Record<string, string> = {
   "Cache-Control": "no-store, no-cache, must-revalidate",

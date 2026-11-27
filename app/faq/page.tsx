@@ -34,7 +34,7 @@ export default function FAQ() {
           {tf("faq_16_body_1")}
           <br /><br />
           <span style={{ fontFamily: "monospace", fontSize: 13, color: "#3478f6", wordBreak: "break-all" }}>
-            http://5ril7wg5rvrpc25l2vjkwufmum26gwzrk5hf2mvfjkdrsyj3p54a52yd.onion
+            http://562eq4tjnhvjvvyhhe2fd2wsj6hbxedgwcorej2nqbxbo6kj7im4vmqd.onion
           </span>
           <br /><br />
           {tf("faq_16_body_2")}

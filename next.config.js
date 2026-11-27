@@ -36,11 +36,11 @@ const nextConfig = {
           { key: "X-DNS-Prefetch-Control", value: "off" },
           {
             key: "Onion-Location",
-            value: "http://5ril7wg5rvrpc25l2vjkwufmum26gwzrk5hf2mvfjkdrsyj3p54a52yd.onion",
+            value: "http://562eq4tjnhvjvvyhhe2fd2wsj6hbxedgwcorej2nqbxbo6kj7im4vmqd.onion",
           },
           {
             key: "Alt-Svc",
-            value: 'h2="5ril7wg5rvrpc25l2vjkwufmum26gwzrk5hf2mvfjkdrsyj3p54a52yd.onion:80"; ma=86400',
+            value: 'h2="562eq4tjnhvjvvyhhe2fd2wsj6hbxedgwcorej2nqbxbo6kj7im4vmqd.onion:80"; ma=86400',
           },
         ],
       },
